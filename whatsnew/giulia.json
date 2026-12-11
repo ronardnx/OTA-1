@@ -1,34 +1,38 @@
 {
-  "title": "What's new in PenguinOS 17.0.3",
-  "hello_subtitle": "Celerity for OnePlus 13R",
+  "title": "What's new in PenguinOS 17.1",
+  "hello_subtitle": "Celerity for OnePlus 13R & Ace 5",
   "highlights": [
     {
-      "title": "6.6.139 kernel",
-      "summary": "Rebased to Android 15 6.6.139 kernel built with Clang 22, BBRv3, FQ qdisc, ZSTD -O3, and scheduler/storage/wakeup optimizations"
+      "title": "Celerity 17.1 & Unified Build",
+      "summary": "Updated to Celerity 17.1 and unified OnePlus 13R and Ace 5 builds"
     },
     {
-      "title": "GameBar & Bypass Charging",
-      "summary": "Added GameBar overlay and per-app Bypass Charging in OnePlus Settings"
+      "title": "Kernel & Power",
+      "summary": "Enabled RCU_LAZY, power-efficient workqueues, wakelock GC, BBRv3, and ZSTD ZRAM; updated CPU capacities from Coremark and fixed qseecom freezer handling"
     },
     {
-      "title": "Kernel Manager & Charging Speed",
-      "summary": "Added Kernel Manager and a 3-mode Charging Speed setting with a Quick Settings tile"
+      "title": "Scheduler & Backports",
+      "summary": "Backported upstream Linux and ACK scheduler, tick/nohz, workqueue, FUSE, and runtime PM optimizations"
     },
     {
-      "title": "Audio fixes",
-      "summary": "Switched back to the stock Oplus audio HAL with AOSP volume curves and speaker protection enabled, fixing low volume and audio bugs"
+      "title": "Battery & Tuning",
+      "summary": "Tuned WALT, Wi-Fi idle power, UFS/GPU/LTPO idle timers, lmkd zram, and app launch boosts; dropped interaction boosts and kept dex2oat off the prime core"
     },
     {
-      "title": "Aperture fixes",
-      "summary": "Fixed Aperture camera issues when switching modes in HDR"
+      "title": "Debug & Log Cleanup",
+      "summary": "Disabled kernel debugging, EDL defaults, debug modules, block iostats, and IMS QXDM logging; cleaned up display, fingerprint, and touchpanel log spam"
     },
     {
-      "title": "Blob cleanup",
-      "summary": "Dropped unused OplusCamera APS, AIBoost/AIFrame, ACDB, legacy firmware, and debug blobs"
+      "title": "Display & Fingerprint",
+      "summary": "Added LTPO in kernel and DeviceSettings; fixed AntiFlicker, HTPR up to 360Hz, and Screen-Off UDFPS"
     },
     {
-      "title": "eSIM fix",
-      "summary": "Fixed eSIM reading at first boot"
+      "title": "SIM & Network",
+      "summary": "Fixed physical SIM2 slot with eSIM support in DeviceSettings and updated apns.conf from AOSP"
+    },
+    {
+      "title": "Tree & SELinux Cleanup",
+      "summary": "Dropped unused blobs and 6.1 init nodes and fixed remaining SELinux noise"
     }
   ]
 }
